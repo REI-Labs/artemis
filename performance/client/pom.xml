@@ -14,7 +14,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>17</maven.compiler.release>
     <maven.minimum.version>3.9.16</maven.minimum.version>
-    <activemq.classic.version>6.2.6</activemq.classic.version>
+    <activemq.classic.version>6.2.7</activemq.classic.version>
     <qpid.jms.version>2.10.0</qpid.jms.version>
     <jakarta.jms.version>3.1.0</jakarta.jms.version>
     <junit.version>6.1.2</junit.version>
